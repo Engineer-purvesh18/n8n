@@ -12,3 +12,10 @@ It trims input, normalizes whitespace to dashes, removes unsupported characters,
 Added a small TypeScript example that sanitizes workflow names for safe use in filenames or identifiers.
 It trims input, converts whitespace to dashes, removes unsupported characters, and truncates the result to 64 characters.
 
+
+
+## 2026-12-24
+
+Added a small TypeScript example that sanitizes workflow names for safe use in filenames or identifiers.
+It trims input, converts whitespace to dashes, removes unsupported characters, collapses repeated dashes, and truncates the result to 64 characters.
+
