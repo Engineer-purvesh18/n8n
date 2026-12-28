@@ -40,3 +40,10 @@ It trims input, lowercases the text, replaces whitespace with dashes, removes un
 Added a small TypeScript example that builds a simple webhook-style response object.
 It normalizes optional payload fields, supplies defaults, and prints a JSON response with a timestamp.
 
+
+
+## 2026-12-28
+
+Added a small TypeScript example that converts workflow names into filesystem-safe slugs.
+It trims input, lowercases the text, replaces whitespace with dashes, removes unsupported characters, collapses repeated dashes, trims edge dashes, and truncates the result to 64 characters.
+
