@@ -47,3 +47,10 @@ It normalizes optional payload fields, supplies defaults, and prints a JSON resp
 Added a small TypeScript example that converts workflow names into filesystem-safe slugs.
 It trims input, lowercases the text, replaces whitespace with dashes, removes unsupported characters, collapses repeated dashes, trims edge dashes, and truncates the result to 64 characters.
 
+
+
+## 2026-12-29
+
+Added a small TypeScript example that turns workflow names into filesystem-safe slugs.
+It trims input, lowercases the text, replaces whitespace with dashes, removes unsupported characters, collapses repeated dashes, trims edge dashes, and truncates the result to 64 characters.
+
